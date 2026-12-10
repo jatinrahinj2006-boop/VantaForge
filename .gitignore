@@ -1,0 +1,30 @@
+# Local sample/reference projects (excluded from skill distribution)
+projects/
+
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Generated audit, screenshot, and review outputs
+vantaforge-screenshots/
+vantaforge-review/
+.vantaforge-memory.db
+*.sqlite
+*.db
+HANDOFF.md
+handoff.json
+.tmp-HANDOFF.md
+.tmp-handoff.json
+
+# Test & tooling artifacts
+.self-test-tmp/
+.code-review-graph/
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+{
+  "name": "vanta-forge",
+  "version": "1.0.0",
+  "description": "Research-led UI/UX design and implementation skill for websites, web apps, mobile apps, dashboards, and interactive digital products.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "self-test": "python scripts/self_test.py --root . --fix",
+    "audit": "python scripts/ui_static_audit.py . --exclude projects --exclude demo",
+    "check:screenshot": "node --check scripts/screenshot_review.mjs",
+    "score": "python scripts/visual_score.py --report vantaforge-screenshots/report.json --out vantaforge-screenshots/score.json --markdown vantaforge-screenshots/VISUAL_SCORE.md",
+    "refine": "python scripts/refine_ui.py --project . --out vantaforge-review",
+    "pick-template": "python scripts/template_picker.py",
+    "dna": "python scripts/extract_design_dna.py ."
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "playwright": "^1.59.1"
+  }
+}

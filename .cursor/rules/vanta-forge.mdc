@@ -1,0 +1,23 @@
+---
+description: Research-led UI/UX design and implementation for websites, web apps, mobile apps, dashboards, and interactive digital products.
+globs:
+alwaysApply: false
+---
+
+# VantaForge
+
+Use this rule when the user asks to create, audit, or improve a web or mobile product interface that should feel useful and intentionally designed.
+
+Read and follow the workflow in:
+- SKILL.md
+- references/premium-ui-checklist.md
+- references/research-synthesis.md
+
+When invoked:
+1. Inspect the project, identify platform and user goals, and clarify only consequential unknowns.
+2. Map core user journeys, screens, states, and component needs.
+3. Research relevant product patterns for new or unfamiliar work when web access is available.
+4. Translate evidence into an original visual direction; do not copy references.
+5. Implement using the existing platform and project conventions.
+6. Review usability, responsive/adaptive behavior, accessibility basics, and visual quality.
+7. Use web-specific audits only for web projects; report what was actually verified.

@@ -1,0 +1,39 @@
+{
+  "templates": [
+    {
+      "id": "saas-dashboard",
+      "path": "assets/templates/saas-dashboard",
+      "modes": ["saas-dashboard"],
+      "use_when": "Operational SaaS, CRM, analytics, internal tools, admin panels, and dense product workspaces.",
+      "first_viewport": "Actual product surface with navigation, priority data, workflow action, and state examples."
+    },
+    {
+      "id": "ecommerce-product",
+      "path": "assets/templates/ecommerce-product",
+      "modes": ["ecommerce"],
+      "use_when": "Product pages, premium commerce, product inspection, booking commerce, and variant-led purchase flows.",
+      "first_viewport": "Product media, variant controls, price/trust information, and primary buy/book action."
+    },
+    {
+      "id": "editorial-venue",
+      "path": "assets/templates/editorial-venue",
+      "modes": ["cinematic", "premium-build"],
+      "use_when": "Restaurants, venues, hotels, cultural experiences, luxury services, and editorial brand pages.",
+      "first_viewport": "Place/product/experience evidence, atmospheric copy, and findable primary action."
+    },
+    {
+      "id": "portfolio-case-study",
+      "path": "assets/templates/portfolio-case-study",
+      "modes": ["portfolio"],
+      "use_when": "Designers, developers, studios, creators, agencies, and work-led personal sites.",
+      "first_viewport": "Actual work sample, role/specialty, project proof, and view-work/contact action."
+    },
+    {
+      "id": "motion-3d-hero",
+      "path": "assets/templates/motion-3d-hero",
+      "modes": ["motion-3d", "cinematic"],
+      "use_when": "3D scenes, animated heroes, scroll choreography, Spline/Rive/Lottie/Three.js concepts, and immersive product pages.",
+      "first_viewport": "Product-relevant motion or 3D scene, fallback content, reduced-motion behavior, and primary action."
+    }
+  ]
+}

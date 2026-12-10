@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "type": "concept",
+      "content": "useEffect cleanup",
+      "metadata": {
+        "evidence": "User fixed stale subscriptions by returning a cleanup function.",
+        "confidence": 0.86,
+        "tags": ["react", "hooks"]
+      }
+    },
+    {
+      "type": "bug",
+      "content": "missing dependency array",
+      "metadata": {
+        "evidence": "User encountered repeated React effects caused by a missing dependency array.",
+        "confidence": 0.82,
+        "tags": ["react", "hooks"]
+      }
+    },
+    {
+      "type": "pattern",
+      "content": "static UI audit before visual review",
+      "metadata": {
+        "evidence": "User added static checks before screenshot-based review.",
+        "confidence": 0.78,
+        "tags": ["frontend", "qa"]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_content": "useEffect cleanup",
+      "to_content": "missing dependency array",
+      "relationship": "similar_to",
+      "weight": 0.35
+    }
+  ]
+}

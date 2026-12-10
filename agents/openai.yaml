@@ -1,0 +1,4 @@
+interface:
+  display_name: "VantaForge"
+  short_description: "Research-led UI design for web and mobile"
+  default_prompt: "Use $vanta-forge to design, build, or refine this product UI for its users and platform."

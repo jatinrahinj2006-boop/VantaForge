@@ -1,0 +1,27 @@
+{
+  "project_name": "VantaForge",
+  "product_context": "Research-led AI UI skill with premium UI workflow, graph memory, screenshot review, static audit, app integrations, and project hand-off support.",
+  "decisions": [
+    "Use a portable skill folder as the core package.",
+    "Use Cursor rules, Windsurf skills, and Claude skills for app integrations.",
+    "Generate HANDOFF.md as the primary hand-off artifact."
+  ],
+  "open_work": [
+    "Add Next.js and shadcn starter variants.",
+    "Build a production TypeScript memory SDK.",
+    "Add hand-off import mode that turns HANDOFF.md into an actionable plan."
+  ],
+  "risks": [
+    "Screenshot review depends on Playwright availability.",
+    "Some app integrations depend on each editor's current skill/rule support."
+  ],
+  "verification": [
+    "Run static audit.",
+    "Syntax-check Python scripts.",
+    "Run project build/test command when available."
+  ],
+  "memory_updates": [
+    "Project added a hand-off workflow for AI-to-AI continuation."
+  ],
+  "next_ai_instructions": "Preserve existing user edits. Continue the open work in priority order. Do not restart discovery from scratch."
+}
