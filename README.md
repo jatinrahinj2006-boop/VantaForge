@@ -27,7 +27,7 @@ VantaForge fixes that by giving any coding agent a complete design-director work
 Requires **Python 3.10+** (and **Node.js + Playwright** only if you run live browser screenshot reviews).
 
 ```bash
-git clone https://github.com/<your-username>/vanta-forge.git
+git clone https://github.com/jatinrahinj2006-boop/vanta-forge.git
 cd vanta-forge
 python scripts/install_integrations.py --scope user
 ```
